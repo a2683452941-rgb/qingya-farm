@@ -1,0 +1,11 @@
+/存档/
+/运行数据/
+/备份/
+/desktop/试玩验证/
+/desktop/game.bin
+/node_modules/
+/晴芽农场.exe
+/发布/
+*.log
+Thumbs.db
+Desktop.ini

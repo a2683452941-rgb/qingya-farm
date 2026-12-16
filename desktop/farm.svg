@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="straw" x1="0" y1="0" x2=".35" y2="1">
+      <stop stop-color="#fff19b"/><stop offset=".5" stop-color="#ffcf44"/><stop offset="1" stop-color="#f49e2c"/>
+    </linearGradient>
+    <linearGradient id="bud" x1=".35" y1=".1" x2=".56" y2="1">
+      <stop stop-color="#c7f862"/><stop offset="1" stop-color="#6ac83b"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#66371e" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" transform="rotate(-8 128 164)">
+    <path d="M9 173C9 136 74 121 128 121S247 136 247 173V182C247 219 183 237 128 237S9 219 9 182Z" fill="#ed902e"/>
+    <ellipse cx="128" cy="170" rx="119" ry="53" fill="#ffdb62" stroke-width="7"/>
+    <path fill="none" stroke="#dc8a31" stroke-width="5" stroke-dasharray="8 10" d="M27 172C29 217 227 217 229 172"/>
+    <path fill="none" stroke="#fff5b5" stroke-width="8" d="M23 164Q28 154 43 150M38 195Q46 201 55 203"/>
+    <path d="M52 157L58 120C64 79 90 68 128 68S192 79 198 120L204 157C206 180 167 190 128 190S50 180 52 157Z" fill="url(#straw)"/>
+    <path fill="none" stroke="#fff6bf" stroke-width="10" d="M76 114Q80 96 102 90"/>
+    <path fill="none" stroke="#d88426" stroke-width="5" d="M155 107l10-3m7 11 9-4m-33 9 9-2"/>
+    <path fill="#ff5445" stroke-width="8" d="M57 123Q78 142 128 142T199 123L204 156C205 173 175 187 128 187S51 173 52 156Z"/>
+    <path fill="#c5252c" stroke="none" d="M57 152Q80 169 128 169T199 152Q201 181 128 182T57 152"/>
+    <path fill="none" stroke="#ffb28a" stroke-width="6" d="M77 147Q85 151 95 152"/>
+    <g transform="translate(175 161) rotate(7)" stroke-width="6">
+      <path fill="#fffdec" d="M-11-15C-13-31 13-31 11-15C27-22 35 2 18 5C31 19 6 33 0 16C-8 34-30 19-18 5C-35 2-27-22-11-15Z"/>
+      <circle r="9" fill="#ffbe2c" stroke-width="4"/>
+    </g>
+    <path fill="none" d="M129 91Q128 68 123 57"/>
+    <path fill="url(#bud)" d="M127 62C95 69 76 50 74 19Q123 14 127 62Z"/>
+    <path fill="url(#bud)" d="M128 62C126 26 150 12 190 15C187 49 166 66 128 62Z"/>
+    <path fill="none" stroke="#4b8e30" stroke-width="6" d="M120 58L101 42M135 58L158 38"/>
+  </g>
+</svg>

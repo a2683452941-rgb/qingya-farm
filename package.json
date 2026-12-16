@@ -1,0 +1,10 @@
+{
+  "name": "qingya-farm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "powershell.exe -NoProfile -File desktop/build.ps1",
+    "test": "node --test"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
