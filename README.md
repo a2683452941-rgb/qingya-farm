@@ -2,7 +2,7 @@
 
 一款中文单机 3D 种田游戏。清晨给番茄浇水，午后去海边碰碰运气，天黑前回到小院，点一盏自己做的星月灯。
 
-**[下载 Windows 64 位版 · v2.0.0](https://github.com/a2683452941-rgb/qingya-farm/releases/download/v2.0.0/Qingya-Farm-2.0.0-win-x64.zip)**　·　[版本说明](https://github.com/a2683452941-rgb/qingya-farm/releases/tag/v2.0.0)　·　[游玩指南与配方](开始游玩.md)　·　[查看岛屿地图](风铃岛·地图.png)
+**[下载 Windows 64 位版 · v2.0.0](https://github.com/a2683452941-rgb/qingya-farm/raw/refs/heads/main/downloads/Qingya-Farm-2.0.0-win-x64.zip)**　·　[游玩指南与配方](开始游玩.md)　·　[查看岛屿地图](风铃岛·地图.png)
 
 ![晴芽农场实机画面，红瓦小屋和杂货铺前种着胡萝卜、番茄与南瓜](晴芽农场-实机画面.png)
 
